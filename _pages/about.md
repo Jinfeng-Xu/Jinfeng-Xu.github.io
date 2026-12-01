@@ -314,23 +314,23 @@ scrollbar-color: #2c3e50 #e9ecef;
 </style>
 
 <ul style="list-style-type: none; padding-left: 0; margin: 0;">
-<li><em>2026.12:</em> 🎉 One paper on LLM-based recommendation has been accepted by <strong>AAAI 2027</strong>. </li>
+<li><em>2026.12:</em> 🎉 One paper on LLM-based recommendation has been accepted by <strong>AAAI 2027</strong>! </li>
 <li><em>2026.12:</em> 🎉 One collaborative paper has been accepted by <strong>AAAI 2027</strong>. Congratulations to <strong>Wenhao Yuan</strong>! </li>  
 <li><em>2026.11:</em> 📚️ I serve as a reviewer for <strong>WWW 2027</strong>. </li>
-<li><em>2026.11:</em> 🎉 One paper on generative recommendation has been accepted by <strong>KDD 2027</strong>!</li>
-<li><em>2026.11:</em> 🎉 Two papers on mutlimodal recommendation and recommender agent have been accepted by <strong>WSDM 2027 (one main (<font color="red">Oral</font>) and one findings)</strong>!</li>
+<li><em>2026.11:</em> 🎉 One paper on generative recommendation has been accepted by <strong>KDD 2027</strong>! </li>
+<li><em>2026.11:</em> 🎉 Two papers on mutlimodal recommendation and recommender agent have been accepted by <strong>WSDM 2027 (one main (<font color="red">Oral</font>) and one findings)</strong>! </li>
 <li><em>2026.10:</em> 🎉 One collaborative paper has been accepted by <strong> IEEE Transactions on Information Forensics and Security (TIFS)</strong>. Congratulations to <strong>Shuo Yang</strong>! </li>  
 <li><em>2026.09:</em> 🎉 One collaborative paper has been accepted by <strong>NeurIPS 2026 (<font color="red">Spotlight</font> - Top 3.7% of all accepted papers)</strong>. Congratulations to <strong>Jinze Li</strong>! </li>  
 <li><em>2026.09:</em> 📚️ I serve as a reviewer for <strong>VLDB Journal (VLDBJ)</strong>. </li>
-<li><em>2026.09:</em> 🎉 One conference extension paper on mutlimodal recommendation has been accepted by <strong>ACM Transactions on Recommender Systems (TORS - Highlights of SIGIR 25)</strong>. </li>
+<li><em>2026.09:</em> 🎉 One conference extension paper on mutlimodal recommendation has been accepted by <strong>ACM Transactions on Recommender Systems (TORS - Highlights of SIGIR 25)</strong>! </li>
 <li><em>2026.09:</em> 📚️ I serve as a reviewer for <strong>ICLR 2027</strong>. </li>
 <li><em>2026.08:</em> 🎉 Two collaborative papers have been accepted by <strong>EMNLP 2026 (one main and one findings)</strong>. Congratulations to <strong>Weijie Liu</strong> and <strong>Wenhao Yuan</strong>! </li>
 <li><em>2026.08:</em> 📚️ I serve as a reviewer for <strong>IEEE Internet of Things Journal (IoTJ)</strong>. </li>
 <li><em>2026.08:</em> 🎉 Two collaborative papers have been accepted by <strong>CIKM 2026</strong>. Congratulations to <strong>Wenhao Yuan</strong> and <strong>Shujie Li</strong>! </li>
-<li><em>2026.08:</em> 🎉 One paper on recommendation has been accepted by <strong>CIKM 2026</strong>. </li>
+<li><em>2026.08:</em> 🎉 One paper on recommendation has been accepted by <strong>CIKM 2026</strong>! </li>
 <li><em>2026.08:</em> 📚️ I serve as a reviewer for <strong>Information Fusion (INFFUS)</strong>. </li>
 <li><em>2026.08:</em> 📚️ I serve as a reviewer for <strong>KDD 2027 (Cycle 1)</strong>. </li>
-<li><em>2026.07:</em> 🎉 One paper on mutlimodal recommendation has been accepted by <strong>ACM MM 2026</strong>. </li>
+<li><em>2026.07:</em> 🎉 One paper on mutlimodal recommendation has been accepted by <strong>ACM MM 2026</strong>! </li>
 <li><em>2026.06:</em> 📚️ I serve as a PC member for <strong>AAAI 2027</strong>. </li>
 <li><em>2026.06:</em> 🎉 One collaborative paper has been accepted by <strong>ECCV 2026</strong>. Congratulations to <strong>Wenhao Yuan</strong>! </li>  
 <li><em>2026.05</em> 🎉 Our SIGIR 2025 paper (COHESION) was ranked by Paper Digest as the <strong>Top-11 Most Influential Paper</strong> among 345 accepted papers. (<a href="https://www.paperdigest.org/2026/03/most-influential-sigir-papers-2026-03-version/" target="_blank" rel="noopener noreferrer">Source</a>)</li>
@@ -339,15 +339,15 @@ scrollbar-color: #2c3e50 #e9ecef;
 <li><em>2026.05:</em> 🎉 One collaborative paper has been accepted by <strong>ICML 2026</strong>. Congratulations to <strong>Jian Chen</strong>! </li>  
 <li><em>2026.04:</em> 📚️ I serve as a reviewer for <strong>IEEE Transactions on Computational Social System (TCSS)</strong>. </li>
 <li><em>2026.04:</em> 🎉 Two collaborative papers have been accepted by <strong>ACL 2026 (main)</strong>. Congratulations to <strong>Jinze Li</strong> and <strong>Wenhao Yuan</strong>! </li>
-<li><em>2026.04:</em> 🎉 One paper on mutlimodal recommendation has been accepted by <strong>SIGIR 2026  (<font color="red">Oral</font>)</strong>. </li>
-<li><em>2026.04:</em> 🎉 One conference extension paper on mutlimodal recommendation has been accepted by <strong>ACM Transactions on Recommender Systems (TORS - Highlights of RecSys 25)</strong>. </li>
+<li><em>2026.04:</em> 🎉 One paper on mutlimodal recommendation has been accepted by <strong>SIGIR 2026 (<font color="red">Oral</font>)</strong>! </li>
+<li><em>2026.04:</em> 🎉 One conference extension paper on mutlimodal recommendation has been accepted by <strong>ACM Transactions on Recommender Systems (TORS - Highlights of RecSys 25)</strong>! </li>
 <li><em>2026.03:</em> 🎉 One paper supervised by me as the corresponding author has been accepted by <strong>CVPR 2026 (findings)</strong>. Congratulations to <strong>Ge Wang</strong>! </li>
 <li><em>2026.03:</em> 📚️ I serve as a reviewer for <strong>Neural Networks (NEUNET)</strong>. </li>
 <li><em>2026.03:</em> 📚️ I serve as a reviewer for <strong>Expert Systems With Applications (ESWA)</strong>. </li>
 <li><em>2026.03:</em> 📚️ I serve as a reviewer for <strong>ACM MM 2026</strong>. </li>
 <li><em>2026.03:</em> 📚️ I serve as a reviewer for <strong>ECCV 2026</strong>. </li>
 <li><em>2026.03:</em> 📚️ I serve as a reviewer for <strong>IEEE Transactions on Big Data (TBD)</strong>. </li>
-<li><em>2026.02:</em> 🎉 One paper on mutlimodal sequential recommendation has been accepted by <strong>ICDE 2026  (<font color="red">Oral</font>)</strong>. </li>
+<li><em>2026.02:</em> 🎉 One paper on mutlimodal sequential recommendation has been accepted by <strong>ICDE 2026  (<font color="red">Oral</font>)</strong>! </li>
 <li><em>2026.02:</em> 📚️ I serve as a PC member for <strong>ICMR 2026</strong>. </li>
 <li><em>2026.02:</em> 📚️ I serve as a PC member for <strong>SIGIR 2026</strong>. </li>
 <li><em>2026.01:</em> 📚️ I serve as a reviewer for <strong>KDD 2026 (Cycle 2)</strong>. </li>
@@ -355,15 +355,15 @@ scrollbar-color: #2c3e50 #e9ecef;
 <li><em>2026.01:</em> 📚️ I serve as a reviewer for <strong>ICML 2026</strong>. </li>
 <li><em>2026.01:</em> 📚️ I serve as a reviewer for <strong>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</strong>. </li>
 <li><em>2025.12:</em> 📚️ I serve as a reviewer for <strong>Information Processing and Management (IPM)</strong>. </li>
-<li><em>2025.12:</em> 🎉 One paper on group recommendation has been accepted by <strong>ACM Transactions on Information Systems (TOIS)</strong>. </li>
+<li><em>2025.12:</em> 🎉 One paper on group recommendation has been accepted by <strong>ACM Transactions on Information Systems (TOIS)</strong>! </li>
 <li><em>2025.11:</em> 📚️ I serve as a reviewer for <strong>Neurocomputing (NEUCOM)</strong>. </li>
 <li><em>2025.11:</em> 📚️ I serve as a reviewer for <strong>Pattern Recognition (PR)</strong>. </li>
-<li><em>2025.11:</em> 🎉 Two papers on universal graph prompt tuning and mutlimodal recommendation have been accepted by <strong>KDD 2026 (including one  (<font color="red">Oral</font>))</strong>. </li>
+<li><em>2025.11:</em> 🎉 Two papers on universal graph prompt tuning and mutlimodal recommendation have been accepted by <strong>KDD 2026 (including one  (<font color="red">Oral</font>))</strong>! </li>
 <li><em>2025.11:</em> 📚️ I serve as a reviewer for <strong>Kwowledge-Based System (KBS)</strong>. </li>
 <li><em>2025.11:</em> 📚️ I serve as a reviewer for <strong>IEEE Wireless Communications (IEEE WCM)</strong>. </li>
 <li><em>2025.11:</em> 📚️ I serve as a reviewer for <strong>WWW 2026 (Full, Short, Web4Good Tracks)</strong>. </li>
 <li><em>2025.11:</em> 🎈 Honored to provide a presentation seminar at Hanyang University. Grateful to <strong>Prof. Sang-Wook Kim</strong> for the invitation! </li>
-<li><em>2025.11:</em> 🎉 One paper on multimodal personalized clustering has been accepted by <strong>AAAI 2026</strong>. </li>
+<li><em>2025.11:</em> 🎉 One paper on multimodal personalized clustering has been accepted by <strong>AAAI 2026</strong>! </li>
 <li><em>2025.10:</em> 📚️ I serve as a reviewer for <strong>ICLR 2026</strong>. </li>
 <li><em>2025.10:</em> 📚️ I serve as a reviewer for <strong>ACM Transactions on Knowledge Discovery from Data (ACM TKDD)</strong>. </li>
 <li><em>2025.10:</em> 📚️ I serve as a reviewer for <strong>ACM Transactions on Internet Technology (ACM TOIT)</strong>. </li>
