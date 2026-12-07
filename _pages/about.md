@@ -393,6 +393,19 @@ scrollbar-color: #2c3e50 #e9ecef;
 
 <dl>
 <dt><img align="left" width="100"
+hspace="10" wspace="20" src="../images/SCOPE.png">
+<span class="conference-label">KDD 2027</span>
+</dt>
+<dd><a href="https://arxiv.org/pdf/2612.01572"><strong>Semantic IDs Are Interfaces: Stability-Constrained Evolution for
+Continual Generative Recommendation</strong></a></dd>
+<dd><strong>Jinfeng Xu *</strong>, Zheyu Chen, Ziyue Peng, Shuo Yang, Jinze Li, Jian Chen, Wenhao Yuan, Shujie Li, and Victor Leung</dd>
+<dd> ACM SIGKDD Conference on Knowledge Discovery and Data Mining (<strong>KDD</strong>), 2027</dd>
+</dl>
+
+
+
+<dl>
+<dt><img align="left" width="100"
 hspace="10" wspace="20" src="../images/BRAVE.png">
 <span class="conference-label">WSDM 2027 (<font color="red">Oral</font>)</span>
 </dt>
