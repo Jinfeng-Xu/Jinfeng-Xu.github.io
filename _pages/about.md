@@ -396,8 +396,7 @@ scrollbar-color: #2c3e50 #e9ecef;
 hspace="10" wspace="20" src="../images/BPBC.png">
 <span class="conference-label">AAAI 2027</span>
 </dt>
-<dd><a href="https://arxiv.org/pdf/2612.08653"><strong>Semantic IDs Are Interfaces: Stability-Constrained Evolution for
-Continual Generative Recommendation</strong></a></dd>
+<dd><a href="https://arxiv.org/pdf/2612.08653"><strong>Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation</strong></a></dd>
 <dd><strong>Jinfeng Xu *</strong>, Zheyu Chen, Ziyue Peng, Zheng Lin, Jing Yang, Zhengru Fang, Shuo Yang, Jinze Li, Wenhao Yuan, Jian Chen, and Victor Leung</dd>
 <dd> The Association for the Advancement of Artificial Intelligence (<strong>AAAI</strong>), 2027</dd>
 </dl>
