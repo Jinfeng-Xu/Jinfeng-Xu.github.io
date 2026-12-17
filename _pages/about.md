@@ -314,6 +314,8 @@ scrollbar-color: #2c3e50 #e9ecef;
 </style>
 
 <ul style="list-style-type: none; padding-left: 0; margin: 0;">
+<li><em>2026.12:</em> 🎉 One paper on federated graph learning has been accepted by <strong>ICLR 2027</strong>! </li>
+<li><em>2026.12:</em> 🎉 four collaborative paper have been accepted by <strong>ICLR 2027</strong>! </li>
 <li><em>2026.12:</em> 🎉 One paper on LLM-based recommendation has been accepted by <strong>AAAI 2027</strong>! </li>
 <li><em>2026.12:</em> 🎉 One collaborative paper has been accepted by <strong>AAAI 2027</strong>. Congratulations to <strong>Wenhao Yuan</strong>! </li>  
 <li><em>2026.11:</em> 📚️ I serve as a reviewer for <strong>WWW 2027</strong>. </li>
