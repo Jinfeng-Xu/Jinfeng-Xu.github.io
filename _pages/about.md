@@ -314,7 +314,7 @@ scrollbar-color: #2c3e50 #e9ecef;
 </style>
 
 <ul style="list-style-type: none; padding-left: 0; margin: 0;">
-<li><em>2026.11:</em> 📚️ I serve as a <strong>Guest Editor</strong> for <strong>IEEE Internet of Things Journal (IoTJ) - Special Issue on Swarm AI for the Internet of Things: Multi-Device Cooperation, Distributed Node Coordination, and Collective Intelligence</strong>. </li>
+<li><em>2026.12:</em> 📚️ I serve as a <strong>Guest Editor</strong> for <strong>IEEE Internet of Things Journal (IoTJ) - Special Issue on Swarm AI for the Internet of Things: Multi-Device Cooperation, Distributed Node Coordination, and Collective Intelligence</strong>. </li>
 <li><em>2026.12:</em> 🎉 One paper on federated graph learning has been accepted by <strong>ICLR 2027</strong>! </li>
 <li><em>2026.12:</em> 🎉 Four collaborative papers have been accepted by <strong>ICLR 2027</strong>. Congratulations to <strong>Jinze Li</strong>, <strong>Jianheng Tang</strong>, <strong>Wenhao Yuan</strong>, and <strong>Shujie Li</strong>! </li>
 <li><em>2026.12:</em> 🎉 One paper on LLM-based recommendation has been accepted by <strong>AAAI 2027</strong>! </li>
