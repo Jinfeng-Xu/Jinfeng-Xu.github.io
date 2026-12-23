@@ -317,7 +317,7 @@ scrollbar-color: #2c3e50 #e9ecef;
 <li><em>2026.12:</em> 📚️ I serve as a <strong>Guest Editor</strong> for <strong>IEEE Internet of Things Journal (IoTJ) - Special Issue on Swarm AI for the Internet of Things: Multi-Device Cooperation, Distributed Node Coordination, and Collective Intelligence</strong>. </li>
 <li><em>2026.12:</em> 🎉 One paper on federated graph learning has been accepted by <strong>ICLR 2027</strong>! </li>
 <li><em>2026.12:</em> 🎉 Four collaborative papers have been accepted by <strong>ICLR 2027</strong>. Congratulations to <strong>Jinze Li</strong>, <strong>Jianheng Tang</strong>, <strong>Wenhao Yuan</strong>, and <strong>Shujie Li</strong>! </li>
-<li><em>2026.12:</em> 🎉 One paper on LLM-based recommendation has been accepted by <strong>AAAI 2027</strong>! </li>
+<li><em>2026.12:</em> 🎉 One paper on LLM-based recommendation has been accepted by <strong>AAAI 2027 (<font color="red">Oral</font>)</strong>! </li>
 <li><em>2026.12:</em> 🎉 One collaborative paper has been accepted by <strong>AAAI 2027</strong>. Congratulations to <strong>Wenhao Yuan</strong>! </li>  
 <li><em>2026.11:</em> 📚️ I serve as a reviewer for <strong>WWW 2027</strong>. </li>
 <li><em>2026.11:</em> 🎉 One paper on generative recommendation has been accepted by <strong>KDD 2027</strong>! </li>
@@ -386,6 +386,7 @@ scrollbar-color: #2c3e50 #e9ecef;
 
 
 
+
 </div>
 
 <br/>
@@ -397,7 +398,7 @@ scrollbar-color: #2c3e50 #e9ecef;
 <dl>
 <dt><img align="left" width="100"
 hspace="10" wspace="20" src="../images/BPBC.png">
-<span class="conference-label">AAAI 2027</span>
+<span class="conference-label">AAAI 2027 (<font color="red">Oral</font>)</span>
 </dt>
 <dd><a href="https://arxiv.org/pdf/2612.08653"><strong>Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation</strong></a></dd>
 <dd><strong>Jinfeng Xu *</strong>, Zheyu Chen, Ziyue Peng, Zheng Lin, Jing Yang, Zhengru Fang, Shuo Yang, Jinze Li, Wenhao Yuan, Jian Chen, and Victor Leung</dd>
